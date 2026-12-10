@@ -1,0 +1,13 @@
+i
+we learn the
+linux commands like the
+mkdir
+ls
+pwd
+mkdir ai
+mkdir mi
+mkdir java
+mkdir android
+cd.android
+we had learn this
+

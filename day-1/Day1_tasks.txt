@@ -1,0 +1,12 @@
+I
+aws
+git
+jira
+ansible
+terrafore
+sdlc
+waterfall model
+infrastructure
+obserbility like grapana
+azure
+
